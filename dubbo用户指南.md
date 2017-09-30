@@ -17,7 +17,7 @@
 ```
 
 
-* 配置applicationContext.xml,如下所示:
+* 配置applicationContext.xml,如下所示,如果具体的配置问题请参照[配置详解](https://github.com/yu199195/happylifeplat-tcc/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
 ```
 <!-- Aspect 切面配置，是否开启AOP切面-->
   <aop:aspectj-autoproxy expose-proxy="true"/>
@@ -47,4 +47,4 @@
      </bean>
 ```
 
-* 启动你的项目，如果具体的配置问题请参照[配置详解](https://github.com/yu199195/happylifeplat-tcc/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)或者[dubbo-demo工程](https://github.com/yu199195/happylifeplat-tcc/tree/master/happylifeplat-tcc-demo/happylifeplat-tcc-demo-dubbo)
+* 启动你的项目如果有任何问题请参照[dubbo-demo工程](https://github.com/yu199195/happylifeplat-tcc/tree/master/happylifeplat-tcc-demo/happylifeplat-tcc-demo-dubbo)
