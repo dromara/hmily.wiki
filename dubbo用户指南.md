@@ -9,6 +9,13 @@
 ```
 * 在你的实现项目中引入jar包，并在实现接口上添加:
 @Tcc(confirmMethod = "confirm", cancelMethod = "cancel")confirmMethod，cancelMethod对应为的方法名称
+```
+        <dependency>
+            <groupId>com.happylifeplat.tcc</groupId>
+            <artifactId>happylifeplat-tcc-dubbo</artifactId>
+        </dependency>
+```
+
 
 * 配置applicationContext.xml,如下所示:
 ```
