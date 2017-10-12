@@ -2,14 +2,14 @@
 
 * 在你的实现项目中引入jar包，并在实现接口上添加:
 @Tcc(confirmMethod = "confirm", cancelMethod = "cancel")confirmMethod，cancelMethod对应为的方法名称
-```
+```java
      <dependency>
           <groupId>com.happylifeplat.tcc</groupId>
           <artifactId>happylifeplat-tcc-springcloud</artifactId>
       </dependency>
 ```
 * 配置applicationContext.xml,如下所示，如果具体的配置问题请参照[配置详解](https://github.com/yu199195/happylifeplat-tcc/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
-```
+```xml
 <!-- Aspect 切面配置，是否开启AOP切面-->
   <aop:aspectj-autoproxy expose-proxy="true"/>
   <!--扫描框架的包-->
@@ -41,7 +41,7 @@
 * 在消费方引入jar包，如果消费方也需要进行tcc事务，同上配置
 
 * 在FeignClient上的调用方法上加上@Tcc注解，并指定配置configuration，具体配置可参考以下:
-```
+```java
 @Configuration
 public class MyConfiguration {
 
