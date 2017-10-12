@@ -1,7 +1,7 @@
 ### dubbo用户指南（使用者JDK必须为1.8）
 
 *  在你的接口项目中引入jar包，并在需要参与Tcc分布式事务的接口方法上添加@Tcc注解。
-```
+```java
       <dependency>
           <groupId>com.happylifeplat.tcc</groupId>
           <artifactId>happylifeplat-tcc-annotation</artifactId>
@@ -9,7 +9,7 @@
 ```
 * 在你的实现项目中引入jar包，并在实现接口上添加:
 @Tcc(confirmMethod = "confirm", cancelMethod = "cancel")confirmMethod，cancelMethod对应为的方法名称
-```
+```java
         <dependency>
             <groupId>com.happylifeplat.tcc</groupId>
             <artifactId>happylifeplat-tcc-dubbo</artifactId>
@@ -18,7 +18,7 @@
 
 
 * 配置applicationContext.xml,如下所示,如果具体的配置问题请参照[配置详解](https://github.com/yu199195/happylifeplat-tcc/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
-```
+```xml
 <!-- Aspect 切面配置，是否开启AOP切面-->
   <aop:aspectj-autoproxy expose-proxy="true"/>
   <!--扫描框架的包-->
