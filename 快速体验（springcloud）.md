@@ -4,7 +4,7 @@
 
 * 在每个工程下的更改application.yml 中数据库连接(host，用户名，密码等)
 
-* 在每个工程下 更改applicationContext.xml中的tccDbConfig 数据库连接(host，用户名，密码等)，最好与模块数据库一致
+* 在每个工程下 更改applicationContext.xml中的tccDbConfig 数据库连接(host，用户名，密码等)，推荐：创建一个单独的数据库来存储 比如tcc库
 
 * 启动springcloud-eureka项目
 
