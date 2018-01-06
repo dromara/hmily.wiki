@@ -94,7 +94,7 @@ compensation.zookeeper.sessionTimeOut=200000
 ### 步骤三: 运行 AdminApplication 中的main方法。
 
 
-### 步骤四:在浏览器访问  http://ip:prot/tcc-admin/index.html  ,输入用户名，密码登录。
+### 步骤四:在浏览器访问  http://ip:port/tcc-admin/index.html  ,输入用户名，密码登录。
 
 
 ![登录界面](https://yu199195.github.io/images/happylifeplat-tcc/tccLogin.png)
