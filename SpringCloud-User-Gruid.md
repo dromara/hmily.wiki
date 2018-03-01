@@ -9,7 +9,7 @@
           <version>{you version}<version>
       </dependency>
 ```
-* 配置applicationContext.xml,如下所示，如果具体的配置问题请参照[配置详解](https://github.com/yu199195/hmily/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
+* 配置applicationContext.xml,如下所示，如果具体的配置问题请参照[配置详解](https://github.com/yu199195/hmily/wiki/Configuration)
 ```xml
 <!-- Aspect 切面配置，是否开启AOP切面-->
   <aop:aspectj-autoproxy expose-proxy="true"/>
