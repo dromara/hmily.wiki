@@ -1,4 +1,4 @@
-*  #####  https://github.com/yu199195/hmily/tree/master/happylifeplat-tcc-demo/happylifeplat-tcc-demo-springcloud
+*  #####  https://github.com/yu199195/hmily/tree/master/hmily-tcc-demo/hmily-tcc-demo-springcloud
 
 
 *  #####  Modifiy application.yml on Indicator Item  And Modifiy you jdbc url 
