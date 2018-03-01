@@ -1,4 +1,4 @@
-*  #####  cd https://github.com/yu199195/happylifeplat-tcc/tree/master/happylifeplat-tcc-demo
+*  #####  cd https://github.com/yu199195/hmily/tree/master/hmily-tcc-demo
 
 *  #####  Modifiy application.yml on Indicator Item  And Modifiy you jdbc url 
 
@@ -31,7 +31,7 @@
       <property name="scheduledThreadMax" value="4"/>
       <property name="repositorySupport" value="db"/>
       <property name="tccDbConfig">
-          <bean class="com.happylifeplat.tcc.common.config.TccDbConfig">
+          <bean class="com.hmily.tcc.common.config.TccDbConfig">
               <property name="url"
                         value="jdbc:mysql://192.168.1.68:3306/tcc?useUnicode=true&amp;characterEncoding=utf8"/>
               <property name="driverClassName" value="com.mysql.jdbc.Driver"/>
@@ -51,7 +51,7 @@
 
   <dubbo:protocol accesslog="true" name="dubbo" port="20888"/>
 
-  <dubbo:service interface="com.github.myth.demo.dubbo.account.api.service.AccountService"
+  <dubbo:service interface="com.hmily.tcc.demo.dubbo.account.api.service.AccountService"
                  ref="accountService"/>
    ```
 *  #####  run  DubboTccAccountApplication.java
