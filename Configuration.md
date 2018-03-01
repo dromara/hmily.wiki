@@ -23,9 +23,9 @@
   <!-- Aspect 切面配置，是否开启AOP切面-->
   <aop:aspectj-autoproxy expose-proxy="true"/>
   <!--扫描框架的包-->
-  <context:component-scan base-package="com.happylifeplat.tcc.*"/>
+  <context:component-scan base-package="com.hmily.tcc.*"/>
   <!--启动类属性配置-->
-  <bean id="tccTransactionBootstrap" class="com.happylifeplat.tcc.core.bootstrap.TccTransactionBootstrap">
+  <bean id="tccTransactionBootstrap" class="com.hmily.tcc.core.bootstrap.TccTransactionBootstrap">
          <property name="serializer" value="kryo"/>
          <property name="coordinatorQueueMax" value="5000"/>
          <property name="coordinatorThreadMax" value="4"/>
@@ -37,7 +37,7 @@
          <property name="scheduledThreadMax" value="4"/>
          <property name="repositorySupport" value="db"/>
          <property name="tccDbConfig">
-             <bean class="com.happylifeplat.tcc.common.config.TccDbConfig">
+             <bean class="com.hmily.tcc.common.config.TccDbConfig">
                  <property name="url"
                            value="jdbc:mysql://192.168.1.68:3306/account?useUnicode=true&amp;characterEncoding=utf8"/>
                  <property name="driverClassName" value="com.mysql.jdbc.Driver"/>
@@ -48,7 +48,7 @@
      </bean>
 
 ```
-###### TccTransactionBootstrap 详解（具体参见com.happylifeplat.tcc.common.config.TccConfig）：
+###### TccTransactionBootstrap 详解（具体参见com.hmily.tcc.common.config.TccConfig）：
 ```xml
   <!--数据保存序列化方式  spi扩展支持 java kroy，hessian protostuff 推荐使用kroy-->
   <property name="serializer" value="kryo"/>
@@ -86,7 +86,7 @@
        <!--配置补偿类型为db-->
        <property name="repositorySupport" value="db"/>
         <property name="tccDbConfig">
-            <bean class="com.happylifeplat.tcc.common.config.TccDbConfig">
+            <bean class="com.hmily.tcc.common.config.TccDbConfig">
                 <property name="url"
                           value="jdbc:mysql://192.168.1.68:3306/account?useUnicode=true&amp;characterEncoding=utf8"/>
                 <property name="driverClassName" value="com.mysql.jdbc.Driver"/>
@@ -100,7 +100,7 @@
    <!--配置资源存储类型为reids-->
      <property name="repositorySupport" value="redis" />
         <property name="tccRedisConfig">
-            <bean class="com.happylifeplat.tcc.common.config.TccRedisConfig">
+            <bean class="com.hmily.tcc.common.config.TccRedisConfig">
                 <property name="hostName"
                           value="192.168.1.68"/>
                 <property name="port" value="6379"/>
@@ -115,7 +115,7 @@
      <!--配置补偿类型为zookeeper-->
      <property name="repositorySupport" value="zookeeper"/>
      <property name="tccZookeeperConfig">
-         <bean class="com.happylifeplat.tcc.common.config.TccZookeeperConfig">
+         <bean class="com.hmily.tcc.common.config.TccZookeeperConfig">
              <!--zookeeper host：port-->
              <property name="host"  value="192.168.1.66:2181"/>
              <!--zookeeper  session过期时间-->
@@ -131,7 +131,7 @@
        <!--配置补偿类型为mongodb-->
        <property name="repositorySupport" value="mongodb"/>
         <property name="tccMongoConfig">
-           <bean class="com.happylifeplat.tcc.common.config.TccMongoConfig">
+           <bean class="com.hmily.tcc.common.config.TccMongoConfig">
                <!--mongodb url-->
                <property name="mongoDbUrl"  value="192.168.1.78:27017"/>
                <!--mongodb 数据库-->
@@ -148,7 +148,7 @@
      <!--配置补偿类型为file-->
      <property name="repositorySupport" value="file"/>
      <property name="tccFileConfig">
-            <bean class="com.happylifeplat.tcc.common.config.TccFileConfig">
+            <bean class="com.hmily.tcc.common.config.TccFileConfig">
                 <!--指定文件路径（可填可不填，不填时候，默认就是当前项目所在的路径）-->
                 <property name="path"  value=""/>
                 <!--指定文件前缀，生成文件名称-->
