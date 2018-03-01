@@ -1,8 +1,8 @@
 *  在你的接口项目中引入jar包，并在需要参与Tcc分布式事务的接口方法上添加@Tcc注解。
 ```java
       <dependency>
-          <groupId>com.happylifeplat.tcc</groupId>
-          <artifactId>happylifeplat-tcc-annotation</artifactId>
+          <groupId>com.hmily.tcc</groupId>
+          <artifactId>hmily-tcc-annotation</artifactId>
           <version>{you version}<version>
       </dependency>
 ```
@@ -10,22 +10,22 @@
 @Tcc(confirmMethod = "confirm", cancelMethod = "cancel")confirmMethod，cancelMethod对应为的方法名称
 ```java
         <dependency>
-            <groupId>com.happylifeplat.tcc</groupId>
-            <artifactId>happylifeplat-tcc-dubbo</artifactId>
+            <groupId>com.hmily.tcc</groupId>
+            <artifactId>hmily-tcc-dubbo</artifactId>
             <version>{you version}<version>
         </dependency>
 ```
 
 
-* 配置applicationContext.xml,如下所示,如果具体的配置问题请参照[配置详解](https://github.com/yu199195/happylifeplat-tcc/wiki/Configuration)
+* 配置applicationContext.xml,如下所示,如果具体的配置问题请参照[配置详解](https://github.com/yu199195/hmily/wiki/Configuration)
 
 ```xml
 <!-- Aspect 切面配置，是否开启AOP切面-->
   <aop:aspectj-autoproxy expose-proxy="true"/>
   <!--扫描框架的包-->
-  <context:component-scan base-package="com.happylifeplat.tcc.*"/>
+  <context:component-scan base-package="com.hmily.tcc.*"/>
   <!--启动类属性配置-->
-  <bean id="tccTransactionBootstrap" class="com.happylifeplat.tcc.core.bootstrap.TccTransactionBootstrap">
+  <bean id="tccTransactionBootstrap" class="com.hmily.tcc.core.bootstrap.TccTransactionBootstrap">
          <property name="serializer" value="kryo"/>
          <property name="coordinatorQueueMax" value="5000"/>
          <property name="coordinatorThreadMax" value="4"/>
@@ -37,7 +37,7 @@
          <property name="scheduledThreadMax" value="4"/>
          <property name="repositorySupport" value="db"/>
          <property name="tccDbConfig">
-             <bean class="com.happylifeplat.tcc.common.config.TccDbConfig">
+             <bean class="com.hmily.tcc.common.config.TccDbConfig">
                  <property name="url"
                            value="jdbc:mysql://192.168.1.68:3306/account?useUnicode=true&amp;characterEncoding=utf8"/>
                  <property name="driverClassName" value="com.mysql.jdbc.Driver"/>
@@ -48,4 +48,4 @@
      </bean>
 ```
 
-* 启动你的项目如果有任何问题请参照[dubbo-demo工程](https://github.com/yu199195/happylifeplat-tcc/tree/master/happylifeplat-tcc-demo/happylifeplat-tcc-demo-dubbo)
+* 启动你的项目如果有任何问题请参照[dubbo-demo工程](https://github.com/yu199195/hmily/tree/master/hmily-tcc-demo/hmily-tcc-demo-dubbo)
