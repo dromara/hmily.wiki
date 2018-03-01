@@ -1,4 +1,4 @@
-*  #####  https://github.com/yu199195/happylifeplat-tcc/tree/master/happylifeplat-tcc-demo/happylifeplat-tcc-demo-springcloud
+*  #####  https://github.com/yu199195/hmily/tree/master/happylifeplat-tcc-demo/happylifeplat-tcc-demo-springcloud
 
 
 *  #####  Modifiy application.yml on Indicator Item  And Modifiy you jdbc url 
@@ -18,9 +18,9 @@
    
     ```xml
     
-     <context:component-scan base-package="com.happylifeplat.tcc.*"/>
+     <context:component-scan base-package="com.hmily.tcc.*"/>
      <aop:aspectj-autoproxy expose-proxy="true"/>
-     <bean id="tccTransactionBootstrap" class="com.happylifeplat.tcc.core.bootstrap.TccTransactionBootstrap">
+     <bean id="tccTransactionBootstrap" class="com.hmily.tcc.core.bootstrap.TccTransactionBootstrap">
       <property name="serializer" value="kryo"/>
       <property name="coordinatorQueueMax" value="5000"/>
       <property name="coordinatorThreadMax" value="8"/>
@@ -32,7 +32,7 @@
       <property name="scheduledThreadMax" value="4"/>
       <property name="repositorySupport" value="db"/>
       <property name="tccDbConfig">
-          <bean class="com.happylifeplat.tcc.common.config.TccDbConfig">
+          <bean class="com.hmily.tcc.common.config.TccDbConfig">
               <property name="url"
                         value="jdbc:mysql://192.168.1.68:3306/tcc?useUnicode=true&amp;characterEncoding=utf8"/>
               <property name="driverClassName" value="com.mysql.jdbc.Driver"/>
