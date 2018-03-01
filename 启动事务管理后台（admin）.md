@@ -17,7 +17,8 @@ maven clean install
 ### 步骤一：  配置并且启动Tcc-admin
 * 在项目中的application.properties文件中，修改您的服务端口，redis配置等配置:
 
-```java
+```xml
+
 #admin项目的tomcat端口
 #服务端口
 server.port=8888
