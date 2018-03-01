@@ -17,9 +17,9 @@
    
     ```xml
     
-     <context:component-scan base-package="com.happylifeplat.tcc.*"/>
+     <context:component-scan base-package="com.hmily.tcc.*"/>
      <aop:aspectj-autoproxy expose-proxy="true"/>
-     <bean id="tccTransactionBootstrap" class="com.happylifeplat.tcc.core.bootstrap.TccTransactionBootstrap">
+     <bean id="tccTransactionBootstrap" class="com.hmily.tcc.core.bootstrap.TccTransactionBootstrap">
       <property name="serializer" value="kryo"/>
       <property name="coordinatorQueueMax" value="5000"/>
       <property name="coordinatorThreadMax" value="8"/>
