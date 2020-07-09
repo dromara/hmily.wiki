@@ -1,1 +1,1 @@
-Welcome to the happylifeplat-tcc wiki!
+Welcome to the Hmily wiki!
